@@ -1,0 +1,46 @@
+benchmark: adafortitran
+
+data_config: ${RAN_BENCHMARK_ASSET_ROOT}/source_snapshots/channel_estimation/config/adafortitran_reference_benchmark.yaml
+
+model:
+  config_path: ${RAN_BENCHMARK_ASSET_ROOT}/source_snapshots/channel_estimation/config/adafortitran_paper_strict_repro_train.yaml
+  checkpoint_path: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/channel_estimation/adafortitran/assets/official_public_final/best.pt
+
+matformer:
+  granularities: [1.0, 0.75, 0.5, 0.25, 0.125]
+  validate_granularities: [1.0]
+  eval_granularities: [1.0, 0.75, 0.5, 0.25, 0.125]
+  eval_depth_multipliers: [1.0]
+  eval_mix_schedules:
+    - {name: mix0.125to1_t0.5, low: 0.125, high: 1.0, transition_fraction: 0.5}
+    - {name: mix0.25to1_t0.5, low: 0.25, high: 1.0, transition_fraction: 0.5}
+    - {name: mix0.5to1_t0.5, low: 0.5, high: 1.0, transition_fraction: 0.5}
+
+training:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/runs/adafortitran_matformer
+  device: auto
+  batch_size: 512
+  epochs: 100
+  learning_rate: 1.0e-4
+  weight_decay: 0.0
+  lr_gamma: 0.995
+  num_workers: 8
+  train_limit: 0
+  val_limit: 0
+  normalize_inputs: false
+  validate_every: 5
+  grad_clip_norm: 1.0
+  log_every_batches: 25
+  selection_metric: mse_db
+  seed: 13
+
+evaluation:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/adafortitran
+  split: test
+  batch_size: 512
+  num_workers: 8
+  limit: 0
+  latency_batch_size: 4
+  latency_warmup: 30
+  latency_repeats: 80
+  device: auto

@@ -1,0 +1,45 @@
+task: ammse
+data_config: ${RAN_BENCHMARK_ASSET_ROOT}/source_snapshots/channel_estimation/config/adafortitran_reference_benchmark.yaml
+
+model:
+  family: ammse
+  config_path: ${RAN_BENCHMARK_ASSET_ROOT}/source_snapshots/channel_estimation/config/ammse_paper_strict_current_benchmark.yaml
+  checkpoint_path: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/channel_estimation/ammse/assets/paper_strict_current_benchmark_final/best.pt
+
+elastic:
+  stack_path: encoder.frequency_encoder+encoder.temporal_encoder
+  width_multipliers: [1.0, 0.75, 0.5, 0.25, 0.125]
+  depth_multipliers: [1.0, 0.5, 0.25]
+
+ofa:
+  rewire: norm
+  full_epochs: 10
+  depth_epochs: 20
+  width_depth_epochs: 30
+  supervised_weight: 1.0
+  alignment_weight: 1.0
+  random_subnets_per_batch: 2
+  gradient_clip_norm: 1.0
+  log_every_batches: 2
+  validate_phase: full
+
+training:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA/runs/ammse_ofa
+  device: auto
+  batch_size: 4096
+  learning_rate: 5.0e-5
+  weight_decay: 1.0e-4
+  lr_gamma: 0.998
+  num_workers: 8
+  train_limit: 0
+  val_limit: 0
+  validate_every: 5
+  seed: 13
+
+evaluation:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA/results/ammse
+  split: test
+  batch_size: 8192
+  num_workers: 8
+  val_limit: 0
+  device: auto

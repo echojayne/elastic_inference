@@ -1,0 +1,56 @@
+benchmark: wifo
+
+model:
+  size: little
+  display_model: WiFo little
+  patch_size: 4
+  t_patch_size: 4
+  no_qkv_bias: 0
+  pos_emb: SinCos_3D
+  checkpoint_path: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/channel_prediction/wifo/assets/original_weights/wifo_little.pkl
+
+data:
+  dataset: D1*D2*D3*D4*D5*D6*D7*D8*D9*D10*D11*D12*D13*D14*D15*D16
+  eval_dataset: D1*D5*D9*D15
+  train_val_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/channel_prediction/wifo/assets/train_val_data
+  test_data_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/channel_prediction/wifo/assets/test_data
+  train_split: train
+  val_split: val
+  task_specs: temporal:0.5,fre:0.5
+
+matformer:
+  granularities: [1.0, 0.5, 0.125]
+  validate_granularities: [1.0]
+  eval_granularities: [1.0, 0.5, 0.125]
+  eval_depth_multipliers: [1.0]
+  eval_mix_schedules:
+    - {name: mix0.125to1_t0.5, low: 0.125, high: 1.0, transition_fraction: 0.5}
+    - {name: mix0.5to1_t0.5, low: 0.5, high: 1.0, transition_fraction: 0.5}
+
+training:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/runs/wifo_little_matformer
+  device: auto
+  batch_size: 16
+  epochs: 5
+  learning_rate: 5.0e-5
+  weight_decay: 1.0e-4
+  lr_gamma: 0.998
+  num_workers: 4
+  train_limit: 0
+  val_limit: 0
+  validate_every: 5
+  grad_clip_norm: 1.0
+  log_every_batches: 100
+  selection_metric: nmse
+  seed: 13
+
+evaluation:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/wifo_little
+  split: test
+  batch_size: 64
+  num_workers: 4
+  limit: 0
+  latency_batch_size: 8
+  latency_warmup: 15
+  latency_repeats: 40
+  device: auto

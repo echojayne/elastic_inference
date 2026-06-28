@@ -1,0 +1,11 @@
+{
+  "config": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/configs/wifo_small.yaml",
+  "checkpoint": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/runs/wifo_small_matformer/matformer_best.pt",
+  "points_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/latency_retest_20260525/wifo_small/matformer_subnet_points.csv",
+  "pareto_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/latency_retest_20260525/wifo_small/matformer_pareto.csv",
+  "split": "test",
+  "latency_batch_size": 8,
+  "latency_warmup": 15,
+  "latency_repeats": 40,
+  "lower_is_better": true
+}

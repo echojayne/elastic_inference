@@ -1,0 +1,12 @@
+{
+  "points_dir": "${STRUJEPA_ROOT}/results",
+  "output_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA/results/latency_retest_20260525_bs1_all_methods_smoke_ofa/four_method_bs1_latency_measurements.csv",
+  "devices": [
+    "cuda"
+  ],
+  "warmup_samples": 1,
+  "limit_samples": 1,
+  "num_point_tasks": 1,
+  "started_at": "2026-05-25T20:46:39",
+  "protocol": "BS=1, test split, one plotted point/subnet at a time, timed forward only"
+}

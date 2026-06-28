@@ -1,0 +1,11 @@
+{
+  "config": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/configs/ammse.yaml",
+  "checkpoint": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/runs/ammse_matformer/matformer_best.pt",
+  "points_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/latency_retest_20260525_bs_matched_run2/ammse/matformer_subnet_points.csv",
+  "pareto_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/latency_retest_20260525_bs_matched_run2/ammse/matformer_pareto.csv",
+  "split": "test",
+  "latency_batch_size": 4,
+  "latency_warmup": 30,
+  "latency_repeats": 80,
+  "lower_is_better": true
+}

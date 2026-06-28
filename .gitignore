@@ -1,0 +1,16 @@
+.local_assets/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+logs/
+tmp/
+temp/
+outputs/
+runs/
+*.pt
+*.pth
+*.pkl
+*.ckpt

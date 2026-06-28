@@ -1,0 +1,57 @@
+benchmark: beamformer
+
+model:
+  source_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/source
+  weight_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/assets/original_weights/final
+
+data:
+  csi_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/assets/csi-dataset/homeoffice-communication-28G-csi
+  train_split: t16x16_r2x1_train
+  val_split: t16x16_r2x1_test_small
+  test_split: t16x16_r2x1_test_small
+
+matformer:
+  stack_path: transformer.layers
+  granularities: [1.0, 0.75, 0.5, 0.25]
+  validate_granularities: [1.0, 0.75, 0.5, 0.25]
+  eval_granularities: [1.0, 0.75, 0.5, 0.25]
+  eval_depth_multipliers: [1.0]
+  stages:
+    - {name: full, epochs: 10, granularities: [1.0]}
+    - {name: nested, epochs: 10, granularities: [1.0, 0.75, 0.5, 0.25]}
+  convergence:
+    min_epochs: 3
+    patience: 2
+    min_delta: 0.005
+    require: true
+  eval_mix_schedules:
+    - {name: mix0.25to1_t0.5, low: 0.25, high: 1.0, transition_fraction: 0.5}
+    - {name: mix0.5to1_t0.5, low: 0.5, high: 1.0, transition_fraction: 0.5}
+
+training:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/runs/beamformer_train20k
+  device: auto
+  batch_size: 4
+  epochs: 20
+  learning_rate: 1.0e-5
+  weight_decay: 1.0e-4
+  lr_gamma: 1.0
+  num_workers: 4
+  train_limit: 20000
+  val_limit: 5000
+  validate_every: 1
+  grad_clip_norm: 1.0
+  log_every_batches: 200
+  selection_metric: rss_loss_db
+  seed: 13
+
+evaluation:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/beamformer_train20k
+  split: test
+  batch_size: 4
+  num_workers: 4
+  limit: 5000
+  latency_batch_size: 1
+  latency_warmup: 10
+  latency_repeats: 30
+  device: auto

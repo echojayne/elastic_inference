@@ -1,0 +1,48 @@
+task: wifo
+
+model:
+  family: wifo
+  size: tiny
+  checkpoint_path: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/channel_prediction/wifo/assets/original_weights/wifo_tiny.pkl
+
+elastic:
+  stack_path: blocks
+  width_multipliers: [1.0, 0.5, 0.125]
+  depth_multipliers: [1.0, 0.333333, 0.166667]
+
+data:
+  dataset: D1*D2*D3*D4*D5*D6*D7*D8*D9*D10*D11*D12*D13*D14*D15*D16
+  train_split: train
+  val_split: val
+  mask_ratio: 0.5
+  mask_strategy: random
+  task_specs: random:0.85,temporal:0.5,fre:0.5
+  align_masked_only: true
+
+dynabert:
+  rewire: norm
+  width_epochs: 1
+  depth_epochs: 1
+  supervised_weight: 1.0
+  width_output_weight: 1.0
+  width_hidden_weight: 0.1
+  depth_output_weight: 1.0
+  depth_hidden_weight: 1.0
+  gradient_clip_norm: 1.0
+  log_every_batches: 100
+
+training:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/runs/20260526/wifo_tiny
+  device: auto
+  batch_size: 32
+  learning_rate: 5.0e-5
+  weight_decay: 1.0e-4
+  lr_gamma: 0.998
+  num_workers: 4
+  train_limit: 0
+  val_limit: 0
+  validate_every: 1
+  seed: 100
+
+evaluation:
+  batch_size: 256

@@ -1,0 +1,77 @@
+schema_version: 1
+target_root: ${ELASTIC_INFERENCE_METHODS_ROOT}
+source_root: ${RAN_BENCHMARK_ASSET_ROOT}
+purpose: external_elastic_method_adapter_inventory
+note: >
+  Elastic inference methods are not original RAN benchmark methods. Their
+  shared implementation, train/eval entrypoints, adapters, retained assets, and
+  paper references are separated under each methods/<method> root.
+
+method_layout:
+  core: core elasticization implementation
+  train: training entrypoints and launch scripts
+  eval: inference, evaluation, and plotting entrypoints
+  adapters: task/backbone adaptation configs and notes
+  assets: retained runs, weights, logs, performance payloads, and repository snapshots
+  configs: method-level config copies
+  papers: original paper PDFs
+
+methods:
+  dynabert:
+    method_root: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/dynabert
+    core: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/dynabert/core
+    train: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/dynabert/train
+    eval: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/dynabert/eval
+    adapters: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/dynabert/adapters
+    assets: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/dynabert/assets
+    papers: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/dynabert/papers
+    source: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert
+    paper: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/references/NeurIPS-2020-dynabert-dynamic-bert-with-adaptive-width-and-depth-Paper.pdf
+    local_paper: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/dynabert/papers/NeurIPS-2020-dynabert-dynamic-bert-with-adaptive-width-and-depth-Paper.pdf
+    github: https://github.com/huawei-noah/Pretrained-Language-Model.git
+    retained_commit: 0598f02d7fc4eaa7b4cbc1e9d7ab18bc875c24f9
+  matformer:
+    method_root: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/matformer
+    core: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/matformer/core
+    train: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/matformer/train
+    eval: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/matformer/eval
+    adapters: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/matformer/adapters
+    assets: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/matformer/assets
+    papers: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/matformer/papers
+    source: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer
+    paper: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/references/2310.07707v2.pdf
+    local_paper: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/matformer/papers/2310.07707v2.pdf
+    github: null
+    retained_commit: local_implementation_no_nested_git_found
+  ofa:
+    method_root: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/ofa
+    core: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/ofa/core
+    train: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/ofa/train
+    eval: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/ofa/eval
+    adapters: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/ofa/adapters
+    assets: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/ofa/assets
+    papers: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/ofa/papers
+    source: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA
+    paper: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA/references/1908.09791v5.pdf
+    local_paper: ${ELASTIC_INFERENCE_METHODS_ROOT}/methods/ofa/papers/1908.09791v5.pdf
+    github: https://github.com/mit-han-lab/once-for-all.git
+    retained_commit: f03b2673db313b9167e2a1c2b7a5cad540cc1313
+
+ran_benchmark_adapters:
+  channel_estimation:
+    backbones:
+      - adafortitran
+      - ammse
+    comparison_index: ${RAN_BENCHMARK_ROOT}/tasks/channel_estimation/comparisons/elastic_methods.yaml
+  traffic_prediction:
+    backbones:
+      - itransformer
+    comparison_index: ${RAN_BENCHMARK_ROOT}/tasks/traffic_prediction/comparisons/elastic_methods.yaml
+  channel_prediction_wifo_style:
+    backbones:
+      - wifo
+    comparison_index: ${RAN_BENCHMARK_ROOT}/tasks/channel_prediction_wifo_style/comparisons/elastic_methods.yaml
+  beam_management:
+    backbones:
+      - beamformer
+    comparison_index: ${RAN_BENCHMARK_ROOT}/tasks/beam_management/comparisons/elastic_methods.yaml

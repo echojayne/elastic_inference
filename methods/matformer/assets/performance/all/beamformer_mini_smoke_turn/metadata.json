@@ -1,0 +1,11 @@
+{
+  "config": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/configs/beamformer_mini_smoke.yaml",
+  "checkpoint": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/runs/beamformer_mini_smoke/matformer_last.pt",
+  "points_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/beamformer_mini_smoke_turn/matformer_subnet_points.csv",
+  "pareto_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/beamformer_mini_smoke_turn/matformer_pareto.csv",
+  "split": "test",
+  "latency_batch_size": 1,
+  "latency_warmup": 1,
+  "latency_repeats": 2,
+  "lower_is_better": true
+}

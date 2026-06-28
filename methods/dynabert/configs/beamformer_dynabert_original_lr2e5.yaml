@@ -1,0 +1,45 @@
+task: beamformer
+model:
+  source_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/source
+  weight_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/assets/original_weights/final
+data:
+  csi_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/assets/csi-dataset/homeoffice-communication-28G-csi
+  train_split: t16x16_r2x1_train
+  val_split: t16x16_r2x1_val
+elastic:
+  stack_path: transformer.layers
+  width_multipliers: [1.0, 0.5, 0.25]
+  depth_multipliers: [1.0, 0.5, 0.25]
+dynabert:
+  width_epochs: 10
+  depth_epochs: 10
+  supervised_weight: 0.0
+  width_output_weight: 1.0
+  width_hidden_weight: 0.1
+  depth_output_weight: 1.0
+  depth_hidden_weight: 1.0
+  gradient_clip_norm: 1.0
+  log_every_batches: 200
+  validate_all_subnets: true
+  selection_metric: elastic_rss_loss_db
+  convergence_min_epochs: 3
+  convergence_patience: 2
+  convergence_min_delta: 0.002
+  require_convergence: true
+  rewire: gradient
+  rewire_batches: 0
+  depth_selection: dynabert_original
+  linear_lr_decay: true
+  reset_optimizer_between_phases: true
+training:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/runs/beamformer_original_lr2e5_20260612
+  device: cuda
+  batch_size: 4
+  learning_rate: 2.0e-5
+  weight_decay: 0.0
+  lr_gamma: 1.0
+  num_workers: 4
+  train_limit: 20000
+  val_limit: 5000
+  validate_every: 1
+  seed: 13

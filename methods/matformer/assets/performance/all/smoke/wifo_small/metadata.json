@@ -1,0 +1,11 @@
+{
+  "config": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/configs/wifo_small.yaml",
+  "checkpoint": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/runs/smoke/wifo_small/matformer_last.pt",
+  "points_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/smoke/wifo_small/matformer_subnet_points.csv",
+  "pareto_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/smoke/wifo_small/matformer_pareto.csv",
+  "split": "test",
+  "latency_batch_size": 2,
+  "latency_warmup": 1,
+  "latency_repeats": 2,
+  "lower_is_better": true
+}

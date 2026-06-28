@@ -1,0 +1,79 @@
+model,display_label,source_curve,label,width_multiplier,depth_multiplier,latency_ms,macs_g,metric_value,benchmark,task,metric_key,metric_label,eval_samples,cost_details,mse,mae,nmse,mse_db,front_x
+AdaFortiTran,MatFormer,MatFormer nested FFN,mix0.25to1_t0.5,,1.0,1.701313203573227,0.04128768,-32.78102380594674,adafortitran,,mse_db,MSE (dB),4.0,"{""active_ffn_dim"": null, ""active_layer_indices"": [0, 1, 2, 3, 4, 5], ""active_layers"": 6, ""layer_ffn_multipliers"": [0.25, 0.25, 0.25, 1.0, 1.0, 1.0]}",0.0007203359256188,0.019086847136418,0.0018863519454995,-32.78102380594674,latency_ms
+AdaFortiTran,MatFormer,MatFormer nested FFN,mix0.5to1_t0.5,,1.0,1.7111092135310173,0.04214784,-32.9253594756856,adafortitran,,mse_db,MSE (dB),4.0,"{""active_ffn_dim"": null, ""active_layer_indices"": [0, 1, 2, 3, 4, 5], ""active_layers"": 6, ""layer_ffn_multipliers"": [0.5, 0.5, 0.5, 1.0, 1.0, 1.0]}",0.000704249816481,0.0188019724736611,0.0018442270420491,-32.9253594756856,latency_ms
+AdaFortiTran,MatFormer,MatFormer nested FFN,w0.75_d1,0.75,1.0,1.7136444002389908,0.04214784,-33.06004761409928,adafortitran,,mse_db,MSE (dB),4.0,"{""active_ffn_dim"": 48, ""active_layer_indices"": [0, 1, 2, 3, 4, 5], ""active_layers"": 6, ""layer_ffn_multipliers"": null}",0.0006918300450779,0.0185918187747399,0.0018117032634715,-33.06004761409928,latency_ms
+AdaFortiTran,MatFormer,MatFormer nested FFN,w1_d1,1.0,1.0,1.734932801127434,0.04386816,-33.06381765301844,adafortitran,,mse_db,MSE (dB),4.0,"{""active_ffn_dim"": 64, ""active_layer_indices"": [0, 1, 2, 3, 4, 5], ""active_layers"": 6, ""layer_ffn_multipliers"": null}",0.000689032516287,0.0185794267555077,0.0018043773379176,-33.06381765301844,latency_ms
+AdaFortiTran,MatFormer,MatFormer nested FFN,w0.125_d1,0.125,1.0,1.7500683978199958,0.03784704,-33.01170356792447,adafortitran,,mse_db,MSE (dB),4.0,"{""active_ffn_dim"": 8, ""active_layer_indices"": [0, 1, 2, 3, 4, 5], ""active_layers"": 6, ""layer_ffn_multipliers"": null}",0.0007057921683105,0.0187797350337107,0.0018482660756756,-33.01170356792447,macs_g
+AdaFortiTran,MatFormer,MatFormer nested FFN,w0.75_d1,0.75,1.0,1.7136444002389908,0.04214784,-33.06004761409928,adafortitran,,mse_db,MSE (dB),4.0,"{""active_ffn_dim"": 48, ""active_layer_indices"": [0, 1, 2, 3, 4, 5], ""active_layers"": 6, ""layer_ffn_multipliers"": null}",0.0006918300450779,0.0185918187747399,0.0018117032634715,-33.06004761409928,macs_g
+AdaFortiTran,MatFormer,MatFormer nested FFN,w1_d1,1.0,1.0,1.734932801127434,0.04386816,-33.06381765301844,adafortitran,,mse_db,MSE (dB),4.0,"{""active_ffn_dim"": 64, ""active_layer_indices"": [0, 1, 2, 3, 4, 5], ""active_layers"": 6, ""layer_ffn_multipliers"": null}",0.000689032516287,0.0185794267555077,0.0018043773379176,-33.06381765301844,macs_g
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w1_d0.166667,1.0,0.166667,0.4128277321656545,0.00731136,-28.21863357910137,,,,,,,,,,,latency_ms
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w1_d0.333333,1.0,0.333333,0.5301632006963094,0.01462272,-28.54661545321737,,,,,,,,,,,latency_ms
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w1_d0.5,1.0,0.5,0.6340671996275584,0.02193408,-28.86541943439322,,,,,,,,,,,latency_ms
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w1_d1,1.0,1.0,0.9657141347726186,0.04386816,-29.29825682697107,,,,,,,,,,,latency_ms
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w0.125_d0.166667,0.125,0.166667,0.4374623994032542,0.00168448,-27.90759048292919,,,,,,,,,,,macs_g
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w0.25_d0.166667,0.25,0.166667,0.4284256001313527,0.00182784,-27.936061658982176,,,,,,,,,,,macs_g
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w0.125_d0.333333,0.125,0.333333,0.5518698672453562,0.00336896,-28.222663964204592,,,,,,,,,,,macs_g
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w0.25_d0.333333,0.25,0.333333,0.6073141296704611,0.00365568,-28.28822001647252,,,,,,,,,,,macs_g
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w0.125_d0.5,0.125,0.5,0.6772096017996471,0.00505344,-28.509826920082773,,,,,,,,,,,macs_g
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w0.25_d0.5,0.25,0.5,0.6693194667498271,0.00548352,-28.579456497855062,,,,,,,,,,,macs_g
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w0.125_d1,0.125,1.0,1.054920530319214,0.01010688,-28.686355515724287,,,,,,,,,,,macs_g
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w0.25_d1,0.25,1.0,1.0455861290295918,0.01096704,-28.82089376166538,,,,,,,,,,,macs_g
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w0.5_d1,0.5,1.0,1.003297072649002,0.02193408,-29.076510620519823,,,,,,,,,,,macs_g
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w0.75_d1,0.75,1.0,1.0102752010027567,0.03290112,-29.23481295970172,,,,,,,,,,,macs_g
+AdaFortiTran,StruJEPA,Matrix Transformer Full LPE-add,w1_d1,1.0,1.0,0.9657141347726186,0.04386816,-29.29825682697107,,,,,,,,,,,macs_g
+AdaFortiTran,original,Original baseline,w1_d0.166667,1.0,0.166667,0.4128277321656545,0.00731136,-11.398323790136654,,,,,,,,,,,latency_ms
+AdaFortiTran,original,Original baseline,w0.125_d0.333333,0.125,0.333333,0.5518698672453562,0.00336896,-11.655928905683377,,,,,,,,,,,latency_ms
+AdaFortiTran,original,Original baseline,w0.25_d0.333333,0.25,0.333333,0.6073141296704611,0.00365568,-11.690346538484278,,,,,,,,,,,latency_ms
+AdaFortiTran,original,Original baseline,w1_d0.5,1.0,0.5,0.6340671996275584,0.02193408,-12.33009435185198,,,,,,,,,,,latency_ms
+AdaFortiTran,original,Original baseline,w0.25_d0.5,0.25,0.5,0.6693194667498271,0.00548352,-12.87171406291912,,,,,,,,,,,latency_ms
+AdaFortiTran,original,Original baseline,w0.125_d0.5,0.125,0.5,0.6772096017996471,0.00505344,-12.920685462859868,,,,,,,,,,,latency_ms
+AdaFortiTran,original,Original baseline,w1_d1,1.0,1.0,0.9657141347726186,0.04386816,-29.7142266796693,,,,,,,,,,,latency_ms
+AdaFortiTran,original,Original baseline,w0.125_d0.166667,0.125,0.166667,0.4374623994032542,0.00168448,-10.87097538852699,,,,,,,,,,,macs_g
+AdaFortiTran,original,Original baseline,w0.25_d0.166667,0.25,0.166667,0.4284256001313527,0.00182784,-11.040681217884307,,,,,,,,,,,macs_g
+AdaFortiTran,original,Original baseline,w0.125_d0.333333,0.125,0.333333,0.5518698672453562,0.00336896,-11.655928905683377,,,,,,,,,,,macs_g
+AdaFortiTran,original,Original baseline,w0.25_d0.333333,0.25,0.333333,0.6073141296704611,0.00365568,-11.690346538484278,,,,,,,,,,,macs_g
+AdaFortiTran,original,Original baseline,w0.125_d0.5,0.125,0.5,0.6772096017996471,0.00505344,-12.920685462859868,,,,,,,,,,,macs_g
+AdaFortiTran,original,Original baseline,w0.125_d1,0.125,1.0,1.054920530319214,0.01010688,-17.621371015022376,,,,,,,,,,,macs_g
+AdaFortiTran,original,Original baseline,w0.25_d1,0.25,1.0,1.0455861290295918,0.01096704,-17.92256283907504,,,,,,,,,,,macs_g
+AdaFortiTran,original,Original baseline,w0.75_d1,0.75,1.0,1.0102752010027567,0.03290112,-22.05236848397286,,,,,,,,,,,macs_g
+AdaFortiTran,original,Original baseline,w1_d1,1.0,1.0,0.9657141347726186,0.04386816,-29.7142266796693,,,,,,,,,,,macs_g
+AdaFortiTran,previous StruJEPA,StruJEPA trained,w1_d0.166667,1.0,0.166667,0.4128277321656545,0.00731136,-30.021563034668706,,,,,,,,,,,latency_ms
+AdaFortiTran,previous StruJEPA,StruJEPA trained,w1_d0.333333,1.0,0.333333,0.5301632006963094,0.01462272,-30.09537030017321,,,,,,,,,,,latency_ms
+AdaFortiTran,previous StruJEPA,StruJEPA trained,w0.125_d0.166667,0.125,0.166667,0.4374623994032542,0.00168448,-29.918674117924976,,,,,,,,,,,macs_g
+AdaFortiTran,previous StruJEPA,StruJEPA trained,w0.25_d0.166667,0.25,0.166667,0.4284256001313527,0.00182784,-29.92145207573447,,,,,,,,,,,macs_g
+AdaFortiTran,previous StruJEPA,StruJEPA trained,w0.125_d0.333333,0.125,0.333333,0.5518698672453562,0.00336896,-30.07886763571544,,,,,,,,,,,macs_g
+AdaFortiTran,previous StruJEPA,StruJEPA trained,w0.25_d0.333333,0.25,0.333333,0.6073141296704611,0.00365568,-30.081072090642984,,,,,,,,,,,macs_g
+AdaFortiTran,previous StruJEPA,StruJEPA trained,w0.25_d0.5,0.25,0.5,0.6693194667498271,0.00548352,-30.081434607254344,,,,,,,,,,,macs_g
+AdaFortiTran,previous StruJEPA,StruJEPA trained,w0.5_d0.333333,0.5,0.333333,0.6319722652435302,0.00731136,-30.08888082805001,,,,,,,,,,,macs_g
+AdaFortiTran,previous StruJEPA,StruJEPA trained,w0.75_d0.333333,0.75,0.333333,0.5446730633576711,0.01096704,-30.092064159342225,,,,,,,,,,,macs_g
+AdaFortiTran,previous StruJEPA,StruJEPA trained,w1_d0.333333,1.0,0.333333,0.5301632006963094,0.01462272,-30.09537030017321,,,,,,,,,,,macs_g
+AdaFortiTran,w/o LPE,No layer PE,w1_d0.166667,1.0,0.166667,0.4128277321656545,0.00731136,-27.974789397935304,,,,,,,,,,,latency_ms
+AdaFortiTran,w/o LPE,No layer PE,w1_d0.333333,1.0,0.333333,0.5301632006963094,0.01462272,-28.38778705381144,,,,,,,,,,,latency_ms
+AdaFortiTran,w/o LPE,No layer PE,w1_d0.5,1.0,0.5,0.6340671996275584,0.02193408,-28.698457315490792,,,,,,,,,,,latency_ms
+AdaFortiTran,w/o LPE,No layer PE,w1_d1,1.0,1.0,0.9657141347726186,0.04386816,-29.2352573161804,,,,,,,,,,,latency_ms
+AdaFortiTran,w/o LPE,No layer PE,w0.125_d0.166667,0.125,0.166667,0.4374623994032542,0.00168448,-27.58908833823682,,,,,,,,,,,macs_g
+AdaFortiTran,w/o LPE,No layer PE,w0.25_d0.166667,0.25,0.166667,0.4284256001313527,0.00182784,-27.6243294378156,,,,,,,,,,,macs_g
+AdaFortiTran,w/o LPE,No layer PE,w0.125_d0.333333,0.125,0.333333,0.5518698672453562,0.00336896,-28.03403210005001,,,,,,,,,,,macs_g
+AdaFortiTran,w/o LPE,No layer PE,w0.25_d0.333333,0.25,0.333333,0.6073141296704611,0.00365568,-28.09532981859961,,,,,,,,,,,macs_g
+AdaFortiTran,w/o LPE,No layer PE,w0.125_d0.5,0.125,0.5,0.6772096017996471,0.00505344,-28.29342028749337,,,,,,,,,,,macs_g
+AdaFortiTran,w/o LPE,No layer PE,w0.25_d0.5,0.25,0.5,0.6693194667498271,0.00548352,-28.364949160882333,,,,,,,,,,,macs_g
+AdaFortiTran,w/o LPE,No layer PE,w0.125_d1,0.125,1.0,1.054920530319214,0.01010688,-28.57102112265548,,,,,,,,,,,macs_g
+AdaFortiTran,w/o LPE,No layer PE,w0.25_d1,0.25,1.0,1.0455861290295918,0.01096704,-28.69947908686791,,,,,,,,,,,macs_g
+AdaFortiTran,w/o LPE,No layer PE,w0.5_d1,0.5,1.0,1.003297072649002,0.02193408,-29.00693029986987,,,,,,,,,,,macs_g
+AdaFortiTran,w/o LPE,No layer PE,w0.75_d1,0.75,1.0,1.0102752010027567,0.03290112,-29.164214048469432,,,,,,,,,,,macs_g
+AdaFortiTran,w/o LPE,No layer PE,w1_d1,1.0,1.0,0.9657141347726186,0.04386816,-29.2352573161804,,,,,,,,,,,macs_g
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w1_d0.166667,1.0,0.166667,0.4128277321656545,0.00731136,-26.90828678904954,,,,,,,,,,,latency_ms
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w1_d0.333333,1.0,0.333333,0.5301632006963094,0.01462272,-27.080448777920587,,,,,,,,,,,latency_ms
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w1_d0.5,1.0,0.5,0.6340671996275584,0.02193408,-27.22723479503688,,,,,,,,,,,latency_ms
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w1_d1,1.0,1.0,0.9657141347726186,0.04386816,-27.419796904088244,,,,,,,,,,,latency_ms
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w0.125_d0.166667,0.125,0.166667,0.4374623994032542,0.00168448,-26.709001844586314,,,,,,,,,,,macs_g
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w0.25_d0.166667,0.25,0.166667,0.4284256001313527,0.00182784,-26.72579409309432,,,,,,,,,,,macs_g
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w0.125_d0.333333,0.125,0.333333,0.5518698672453562,0.00336896,-26.94019675390696,,,,,,,,,,,macs_g
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w0.25_d0.333333,0.25,0.333333,0.6073141296704611,0.00365568,-26.96946971140777,,,,,,,,,,,macs_g
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w0.125_d0.5,0.125,0.5,0.6772096017996471,0.00505344,-27.06338081461537,,,,,,,,,,,macs_g
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w0.25_d0.5,0.25,0.5,0.6693194667498271,0.00548352,-27.096529612457296,,,,,,,,,,,macs_g
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w0.125_d1,0.125,1.0,1.054920530319214,0.01010688,-27.20233337615356,,,,,,,,,,,macs_g
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w0.25_d1,0.25,1.0,1.0455861290295918,0.01096704,-27.249459447701856,,,,,,,,,,,macs_g
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w0.5_d1,0.5,1.0,1.003297072649002,0.02193408,-27.33109575335289,,,,,,,,,,,macs_g
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w0.75_d1,0.75,1.0,1.0102752010027567,0.03290112,-27.39223521080887,,,,,,,,,,,macs_g
+AdaFortiTran,w/o weight completion,Output warmup 100+task100,w1_d1,1.0,1.0,0.9657141347726186,0.04386816,-27.419796904088244,,,,,,,,,,,macs_g

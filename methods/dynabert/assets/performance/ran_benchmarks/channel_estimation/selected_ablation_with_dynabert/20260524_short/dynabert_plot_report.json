@@ -1,0 +1,35 @@
+{
+  "output_dir": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short",
+  "prefixes": {
+    "adafortitran": {
+      "points": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/adafortitran_selected_ablation_points.csv",
+      "pareto": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/adafortitran_selected_ablation_pareto.csv",
+      "dynabert_rows": 20,
+      "total_rows": 120
+    },
+    "ammse": {
+      "points": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/ammse_selected_ablation_points.csv",
+      "pareto": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/ammse_selected_ablation_pareto.csv",
+      "dynabert_rows": 15,
+      "total_rows": 90
+    },
+    "itransformer": {
+      "points": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/itransformer_selected_ablation_points.csv",
+      "pareto": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/itransformer_selected_ablation_pareto.csv",
+      "dynabert_rows": 15,
+      "total_rows": 90
+    },
+    "wifo": {
+      "points": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/wifo_selected_ablation_points.csv",
+      "pareto": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/wifo_selected_ablation_pareto.csv",
+      "dynabert_rows": 36,
+      "total_rows": 196
+    }
+  },
+  "plots": {
+    "adafortitran": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/adafortitran_selected_ablation_1x2_pareto.png",
+    "ammse": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/ammse_selected_ablation_1x2_pareto.png",
+    "itransformer": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/itransformer_selected_ablation_1x2_pareto.png",
+    "wifo": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/artifacts/selected_ablation_with_dynabert/20260524_short/wifo_selected_ablation_4x2_pareto.png"
+  }
+}

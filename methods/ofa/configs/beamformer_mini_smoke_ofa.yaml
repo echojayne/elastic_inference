@@ -1,0 +1,35 @@
+task: beamformer
+model:
+  source_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/source
+  weight_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/assets/mini_demo/saved_models
+data:
+  csi_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/assets/mini_demo/indoor_28g_dataset
+  train_split: t16x16_r2x1_test_small
+  val_split: t16x16_r2x1_test_small
+elastic:
+  stack_path: transformer.layers
+  width_multipliers: [1.0, 0.5]
+  depth_multipliers: [1.0, 0.5]
+ofa:
+  full_epochs: 1
+  depth_epochs: 0
+  width_depth_epochs: 0
+  supervised_weight: 1.0
+  alignment_weight: 1.0
+  random_subnets_per_batch: 1
+  gradient_clip_norm: 1.0
+  log_every_batches: 1
+  validate_phase: full
+  rewire: norm
+training:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA/runs/beamformer_mini_smoke
+  device: auto
+  batch_size: 1
+  learning_rate: 1.0e-6
+  weight_decay: 1.0e-4
+  lr_gamma: 1.0
+  num_workers: 0
+  train_limit: 2
+  val_limit: 2
+  validate_every: 1
+  seed: 13

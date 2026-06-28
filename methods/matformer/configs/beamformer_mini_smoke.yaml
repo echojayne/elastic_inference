@@ -1,0 +1,46 @@
+benchmark: beamformer
+
+model:
+  source_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/source
+  weight_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/assets/mini_demo/saved_models
+
+data:
+  csi_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/assets/mini_demo/indoor_28g_dataset
+  train_split: t16x16_r2x1_test_small
+  val_split: t16x16_r2x1_test_small
+  test_split: t16x16_r2x1_test_small
+
+matformer:
+  stack_path: transformer.layers
+  granularities: [1.0, 0.5]
+  validate_granularities: [1.0]
+  eval_granularities: [1.0, 0.5]
+  eval_depth_multipliers: [1.0, 0.5]
+
+training:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/runs/beamformer_mini_smoke
+  device: auto
+  batch_size: 1
+  epochs: 1
+  learning_rate: 1.0e-6
+  weight_decay: 1.0e-4
+  lr_gamma: 1.0
+  num_workers: 0
+  train_limit: 2
+  val_limit: 2
+  validate_every: 1
+  grad_clip_norm: 1.0
+  log_every_batches: 1
+  selection_metric: rss_loss_db
+  seed: 13
+
+evaluation:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/beamformer_mini_smoke
+  split: test
+  batch_size: 1
+  num_workers: 0
+  limit: 2
+  latency_batch_size: 1
+  latency_warmup: 1
+  latency_repeats: 2
+  device: auto

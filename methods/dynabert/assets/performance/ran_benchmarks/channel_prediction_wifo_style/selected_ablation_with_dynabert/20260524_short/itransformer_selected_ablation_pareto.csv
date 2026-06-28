@@ -1,0 +1,67 @@
+model,display_label,source_curve,label,width_multiplier,depth_multiplier,latency_ms,macs_g,metric_value,metric_key,num_samples,mse,mae,rmse,front_x
+iTransformer,DynaBERT,DynaBERT baseline,w1_d0.25,1.0,0.25,0.174485333263874,0.009437184,0.2673063316791177,mae,139.0,0.1406083335336163,0.2673063316791177,0.3748727863212283,latency_ms
+iTransformer,DynaBERT,DynaBERT baseline,w1_d0.5,1.0,0.5,0.2845589349667231,0.018874368,0.2214821615665079,mae,139.0,0.1002421864717126,0.2214821615665079,0.3161769376384268,latency_ms
+iTransformer,DynaBERT,DynaBERT baseline,w1_d1,1.0,1.0,0.4948928018411,0.037748736,0.2050592346157101,mae,139.0,0.0870191736830224,0.2050592346157101,0.2941787540912628,latency_ms
+iTransformer,DynaBERT,DynaBERT baseline,w0.125_d0.25,0.125,0.25,0.1818741326530774,0.001179648,0.2934582630078569,mae,139.0,0.1741590804333309,0.2934582630078569,0.4171570134248665,macs_g
+iTransformer,DynaBERT,DynaBERT baseline,w0.125_d0.5,0.125,0.5,0.2978997319936752,0.002359296,0.2729352974205566,mae,139.0,0.1486900314795885,0.2729352974205566,0.385299098791836,macs_g
+iTransformer,DynaBERT,DynaBERT baseline,w0.125_d1,0.125,1.0,0.5263797322909037,0.004718592,0.2560004703432535,mae,139.0,0.1315300178399188,0.2560004703432535,0.3623928118952744,macs_g
+iTransformer,DynaBERT,DynaBERT baseline,w0.25_d1,0.25,1.0,0.5224832038084666,0.009437184,0.2276265987818189,mae,139.0,0.1069271302909302,0.2276265987818189,0.3262919264731647,macs_g
+iTransformer,DynaBERT,DynaBERT baseline,w0.5_d1,0.5,1.0,0.5158527970314026,0.018874368,0.2169730144438983,mae,139.0,0.0964848676817022,0.2169730144438983,0.3100272217671648,macs_g
+iTransformer,DynaBERT,DynaBERT baseline,w0.75_d1,0.75,1.0,0.5210943977038066,0.028311552,0.2090766569264501,mae,139.0,0.0896695433117502,0.2090766569264501,0.2986696068760302,macs_g
+iTransformer,DynaBERT,DynaBERT baseline,w1_d1,1.0,1.0,0.4948928018411,0.037748736,0.2050592346157101,mae,139.0,0.0870191736830224,0.2050592346157101,0.2941787540912628,macs_g
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w1_d0.25,1.0,0.25,0.174485333263874,0.009437184,0.2172613692798203,,,,,,latency_ms
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w1_d0.5,1.0,0.5,0.2845589349667231,0.018874368,0.2014032458658698,,,,,,latency_ms
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w0.75_d0.5,0.75,0.5,0.2966602653264999,0.014155776,0.1999590362576272,,,,,,latency_ms
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w1_d1,1.0,1.0,0.4948928018411,0.037748736,0.1934911290304266,,,,,,latency_ms
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w0.75_d1,0.75,1.0,0.5210943977038066,0.028311552,0.1934044260344059,,,,,,latency_ms
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w0.125_d0.25,0.125,0.25,0.1818741326530774,0.001179648,0.2348745482431041,,,,,,macs_g
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w0.125_d0.5,0.125,0.5,0.2978997319936752,0.002359296,0.2268342307145647,,,,,,macs_g
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w0.125_d1,0.125,1.0,0.5263797322909037,0.004718592,0.2156948299287892,,,,,,macs_g
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w0.5_d0.5,0.5,0.5,0.2932874669631322,0.009437184,0.2034985409151735,,,,,,macs_g
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w0.75_d0.5,0.75,0.5,0.2966602653264999,0.014155776,0.1999590362576272,,,,,,macs_g
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w0.5_d1,0.5,1.0,0.5158527970314026,0.018874368,0.1974284062497049,,,,,,macs_g
+iTransformer,StruJEPA,Matrix Transformer Full LPE-add,w0.75_d1,0.75,1.0,0.5210943977038066,0.028311552,0.1934044260344059,,,,,,macs_g
+iTransformer,original,Original baseline,w1_d0.25,1.0,0.25,0.174485333263874,0.009437184,0.4337945957835629,,,,,,latency_ms
+iTransformer,original,Original baseline,w1_d0.5,1.0,0.5,0.2845589349667231,0.018874368,0.3423911412414029,,,,,,latency_ms
+iTransformer,original,Original baseline,w1_d1,1.0,1.0,0.4948928018411,0.037748736,0.202520960955311,,,,,,latency_ms
+iTransformer,original,Original baseline,w0.125_d0.25,0.125,0.25,0.1818741326530774,0.001179648,0.5820177304658959,,,,,,macs_g
+iTransformer,original,Original baseline,w0.25_d0.25,0.25,0.25,0.1815317327777544,0.002359296,0.5107104409512856,,,,,,macs_g
+iTransformer,original,Original baseline,w0.5_d0.25,0.5,0.25,0.1796703989307085,0.004718592,0.43910584818545,,,,,,macs_g
+iTransformer,original,Original baseline,w0.5_d0.5,0.5,0.5,0.2932874669631322,0.009437184,0.375485255135049,,,,,,macs_g
+iTransformer,original,Original baseline,w0.75_d0.5,0.75,0.5,0.2966602653264999,0.014155776,0.3623370871269445,,,,,,macs_g
+iTransformer,original,Original baseline,w0.5_d1,0.5,1.0,0.5158527970314026,0.018874368,0.3397308744543748,,,,,,macs_g
+iTransformer,original,Original baseline,w0.75_d1,0.75,1.0,0.5210943977038066,0.028311552,0.300082858303468,,,,,,macs_g
+iTransformer,original,Original baseline,w1_d1,1.0,1.0,0.4948928018411,0.037748736,0.202520960955311,,,,,,macs_g
+iTransformer,previous StruJEPA,StruJEPA trained,w1_d0.25,1.0,0.25,0.174485333263874,0.009437184,0.2780488729476928,,,,,,latency_ms
+iTransformer,previous StruJEPA,StruJEPA trained,w1_d0.5,1.0,0.5,0.2845589349667231,0.018874368,0.2316420227289199,,,,,,latency_ms
+iTransformer,previous StruJEPA,StruJEPA trained,w1_d1,1.0,1.0,0.4948928018411,0.037748736,0.2089659720659256,,,,,,latency_ms
+iTransformer,previous StruJEPA,StruJEPA trained,w0.125_d0.25,0.125,0.25,0.1818741326530774,0.001179648,0.3082319498062134,,,,,,macs_g
+iTransformer,previous StruJEPA,StruJEPA trained,w0.125_d0.5,0.125,0.5,0.2978997319936752,0.002359296,0.2920558750629425,,,,,,macs_g
+iTransformer,previous StruJEPA,StruJEPA trained,w0.125_d1,0.125,1.0,0.5263797322909037,0.004718592,0.2750953435897827,,,,,,macs_g
+iTransformer,previous StruJEPA,StruJEPA trained,w0.5_d0.5,0.5,0.5,0.2932874669631322,0.009437184,0.2539839744567871,,,,,,macs_g
+iTransformer,previous StruJEPA,StruJEPA trained,w0.75_d0.5,0.75,0.5,0.2966602653264999,0.014155776,0.2471034675836563,,,,,,macs_g
+iTransformer,previous StruJEPA,StruJEPA trained,w1_d0.5,1.0,0.5,0.2845589349667231,0.018874368,0.2316420227289199,,,,,,macs_g
+iTransformer,previous StruJEPA,StruJEPA trained,w0.75_d1,0.75,1.0,0.5210943977038066,0.028311552,0.221635028719902,,,,,,macs_g
+iTransformer,previous StruJEPA,StruJEPA trained,w1_d1,1.0,1.0,0.4948928018411,0.037748736,0.2089659720659256,,,,,,macs_g
+iTransformer,w/o LPE,Matrix-row no LPE,w1_d0.25,1.0,0.25,0.174485333263874,0.009437184,0.2342648338928497,,,,,,latency_ms
+iTransformer,w/o LPE,Matrix-row no LPE,w1_d0.5,1.0,0.5,0.2845589349667231,0.018874368,0.2157843804402317,,,,,,latency_ms
+iTransformer,w/o LPE,Matrix-row no LPE,w0.5_d1,0.5,1.0,0.5158527970314026,0.018874368,0.2156924364163721,,,,,,latency_ms
+iTransformer,w/o LPE,Matrix-row no LPE,w0.75_d1,0.75,1.0,0.5210943977038066,0.028311552,0.2130619263906273,,,,,,latency_ms
+iTransformer,w/o LPE,Matrix-row no LPE,w0.125_d0.25,0.125,0.25,0.1818741326530774,0.001179648,0.2565112851506514,,,,,,macs_g
+iTransformer,w/o LPE,Matrix-row no LPE,w0.125_d0.5,0.125,0.5,0.2978997319936752,0.002359296,0.2476460676399066,,,,,,macs_g
+iTransformer,w/o LPE,Matrix-row no LPE,w0.125_d1,0.125,1.0,0.5263797322909037,0.004718592,0.2366927544847666,,,,,,macs_g
+iTransformer,w/o LPE,Matrix-row no LPE,w0.5_d0.5,0.5,0.5,0.2932874669631322,0.009437184,0.2222096832107297,,,,,,macs_g
+iTransformer,w/o LPE,Matrix-row no LPE,w0.75_d0.5,0.75,0.5,0.2966602653264999,0.014155776,0.2160924898205901,,,,,,macs_g
+iTransformer,w/o LPE,Matrix-row no LPE,w0.5_d1,0.5,1.0,0.5158527970314026,0.018874368,0.2156924364163721,,,,,,macs_g
+iTransformer,w/o LPE,Matrix-row no LPE,w0.75_d1,0.75,1.0,0.5210943977038066,0.028311552,0.2130619263906273,,,,,,macs_g
+iTransformer,w/o weight completion,Output warmup 100+task100,w1_d0.25,1.0,0.25,0.174485333263874,0.009437184,0.244092239750375,,,,,,latency_ms
+iTransformer,w/o weight completion,Output warmup 100+task100,w1_d0.5,1.0,0.5,0.2845589349667231,0.018874368,0.2075160857584836,,,,,,latency_ms
+iTransformer,w/o weight completion,Output warmup 100+task100,w1_d1,1.0,1.0,0.4948928018411,0.037748736,0.2063172868044256,,,,,,latency_ms
+iTransformer,w/o weight completion,Output warmup 100+task100,w0.75_d1,0.75,1.0,0.5210943977038066,0.028311552,0.2046568257559975,,,,,,latency_ms
+iTransformer,w/o weight completion,Output warmup 100+task100,w0.125_d0.25,0.125,0.25,0.1818741326530774,0.001179648,0.2544234107724196,,,,,,macs_g
+iTransformer,w/o weight completion,Output warmup 100+task100,w0.125_d0.5,0.125,0.5,0.2978997319936752,0.002359296,0.2375188208312439,,,,,,macs_g
+iTransformer,w/o weight completion,Output warmup 100+task100,w0.125_d1,0.125,1.0,0.5263797322909037,0.004718592,0.2275791987240743,,,,,,macs_g
+iTransformer,w/o weight completion,Output warmup 100+task100,w0.5_d0.5,0.5,0.5,0.2932874669631322,0.009437184,0.2134338450088775,,,,,,macs_g
+iTransformer,w/o weight completion,Output warmup 100+task100,w0.75_d0.5,0.75,0.5,0.2966602653264999,0.014155776,0.2116950584186924,,,,,,macs_g
+iTransformer,w/o weight completion,Output warmup 100+task100,w1_d0.5,1.0,0.5,0.2845589349667231,0.018874368,0.2075160857584836,,,,,,macs_g
+iTransformer,w/o weight completion,Output warmup 100+task100,w0.75_d1,0.75,1.0,0.5210943977038066,0.028311552,0.2046568257559975,,,,,,macs_g

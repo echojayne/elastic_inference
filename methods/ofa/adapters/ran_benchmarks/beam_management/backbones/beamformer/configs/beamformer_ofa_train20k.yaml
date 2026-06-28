@@ -1,0 +1,40 @@
+task: beamformer
+model:
+  source_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/source
+  weight_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/assets/original_weights/final
+data:
+  csi_root: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/beam_management/beamformer/assets/csi-dataset/homeoffice-communication-28G-csi
+  train_split: t16x16_r2x1_train
+  val_split: t16x16_r2x1_test_small
+elastic:
+  stack_path: transformer.layers
+  width_multipliers: [1.0, 0.5, 0.25]
+  depth_multipliers: [1.0, 0.5, 0.25]
+ofa:
+  full_epochs: 0
+  depth_epochs: 10
+  width_depth_epochs: 10
+  supervised_weight: 1.0
+  alignment_weight: 1.0
+  random_subnets_per_batch: 2
+  gradient_clip_norm: 1.0
+  log_every_batches: 200
+  validate_phase: width_depth
+  validate_all_subnets: false
+  convergence_min_epochs: 3
+  convergence_patience: 2
+  convergence_min_delta: 0.005
+  require_convergence: true
+  rewire: norm
+training:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA/runs/beamformer_train20k
+  device: auto
+  batch_size: 4
+  learning_rate: 1.0e-5
+  weight_decay: 1.0e-4
+  lr_gamma: 1.0
+  num_workers: 4
+  train_limit: 20000
+  val_limit: 5000
+  validate_every: 1
+  seed: 13

@@ -1,0 +1,13 @@
+{
+  "points_dir": "results",
+  "output_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA/results/latency_retest_20260527_bs1_converged/four_method_bs1_latency_measurements.csv",
+  "devices": [
+    "cuda",
+    "cpu"
+  ],
+  "warmup_samples": 16,
+  "limit_samples": 0,
+  "num_point_tasks": 264,
+  "started_at": "2026-06-01T20:38:07",
+  "protocol": "BS=1, test split, one plotted point/subnet at a time, timed forward only"
+}

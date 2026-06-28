@@ -1,0 +1,13 @@
+method,display_method,selection_scope,selection,label,scenario_count,nmse_db,latency_us
+strujepa,StruJEPA,all_32_evaluation_scenes,best_performance_subnet,w1_d0.75,32,-3.204236912863585,899.6485862589907
+strujepa,StruJEPA,all_32_evaluation_scenes,fastest_subnet,w1_d0.25,32,-2.999857353423204,664.4814533065073
+strujepa,StruJEPA,all_32_evaluation_scenes,all_subnets_average,all_subnets,32,-2.942704907283411,855.0851986474299
+dynabert,DynaBERT,all_32_evaluation_scenes,best_performance_subnet,w0.0625_d0.5,32,-3.279130862771091,815.2261762879789
+dynabert,DynaBERT,all_32_evaluation_scenes,fastest_subnet,w1_d0.25,32,-3.0437707065085395,668.0256419058423
+dynabert,DynaBERT,all_32_evaluation_scenes,all_subnets_average,all_subnets,32,-2.969590607313928,862.8410000940979
+ofa,OFA,all_32_evaluation_scenes,best_performance_subnet,w0.25_d0.25,32,-3.3611843154319097,809.918051934801
+ofa,OFA,all_32_evaluation_scenes,fastest_subnet,w1_d0.5,32,-3.161171026734746,787.4074735154863
+ofa,OFA,all_32_evaluation_scenes,all_subnets_average,all_subnets,32,-3.049214002899692,917.7455531571468
+matformer,MatFormer,all_32_evaluation_scenes,best_performance_subnet,w0.0625_d1,32,-3.1516627484320896,936.9444860494696
+matformer,MatFormer,all_32_evaluation_scenes,fastest_subnet,w1_d1,32,-3.047734589066526,915.2570057776755
+matformer,MatFormer,all_32_evaluation_scenes,all_subnets_average,all_subnets,32,-2.995845573777043,925.460063794162

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-06-07T00:00:00+08:00",
+  "method": {
+    "name": "StruJEPA",
+    "version": "matrix_transformer_full_lpeadd",
+    "completion_mode": "width_operator_completion",
+    "depth_encoding": "gaussian_cdf",
+    "objective": "task_loss_only",
+    "lambda_output": 0.0,
+    "lambda_repr": 0.0
+  },
+  "slots": {
+    "four_method": {
+      "description": "Current AdaFortiTran, A-MMSE, iTransformer, and WiFo comparison points and Pareto fronts.",
+      "source": "Validated current comparison exports available on 2026-06-07.",
+      "plot_command": "python latest_results/plots/plot_four_method.py",
+      "metrics": {
+        "latency_ms": "Measured batch-size-1 latency in milliseconds.",
+        "macs_g": "Multiply-accumulate operations in billions.",
+        "metric_value": "Task metric; lower is better for all tracked tasks."
+      }
+    },
+    "oai_online": {
+      "description": "Current training-scenario and OOD OAI online evaluations.",
+      "source": "Training-scenario snapshot from 2026-06-05 and OOD snapshot from 2026-06-06.",
+      "plot_command": "python latest_results/plots/plot_oai_online.py",
+      "metrics": {
+        "nmse_db": "Aggregated channel-estimation NMSE in dB; lower is better.",
+        "latency_us": "Isolated batch-size-1 model latency in microseconds."
+      }
+    }
+  },
+  "update_command": "python scripts/update_latest_results.py --help"
+}

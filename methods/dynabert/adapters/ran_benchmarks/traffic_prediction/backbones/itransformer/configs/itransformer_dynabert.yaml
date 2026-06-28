@@ -1,0 +1,36 @@
+task: itransformer
+
+model:
+  family: itransformer
+  source_config_path: ${RAN_BENCHMARK_ASSET_ROOT}/source_snapshots/traffic_forecasting/config/milan_itransformer_train.yaml
+  checkpoint_path: ${RAN_BENCHMARK_ASSET_ROOT}/benchmarks/traffic_forecasting/itransformer/assets/static_baseline/best.pt
+
+elastic:
+  stack_path: encoder
+  width_multipliers: [1.0, 0.75, 0.5, 0.25, 0.125]
+  depth_multipliers: [1.0, 0.5, 0.25]
+
+dynabert:
+  rewire: norm
+  width_epochs: 20
+  depth_epochs: 20
+  supervised_weight: 1.0
+  width_output_weight: 1.0
+  width_hidden_weight: 0.1
+  depth_output_weight: 1.0
+  depth_hidden_weight: 1.0
+  gradient_clip_norm: 1.0
+  log_every_batches: 100
+
+training:
+  output_dir: ${RAN_BENCHMARK_ASSET_ROOT}/baselines/dynabert/runs/20260524/itransformer
+  device: auto
+  batch_size: 64
+  learning_rate: 1.0e-4
+  weight_decay: 0.0
+  lr_gamma: 1.0
+  num_workers: 0
+  train_limit: 0
+  val_limit: 0
+  validate_every: 5
+  seed: 13

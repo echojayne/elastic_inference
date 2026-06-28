@@ -1,0 +1,11 @@
+{
+  "config": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/configs/itransformer.yaml",
+  "checkpoint": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/runs/itransformer_matformer/matformer_best.pt",
+  "points_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/itransformer/matformer_subnet_points.csv",
+  "pareto_csv": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/matformer/results/itransformer/matformer_pareto.csv",
+  "split": "test",
+  "latency_batch_size": 64,
+  "latency_warmup": 30,
+  "latency_repeats": 100,
+  "lower_is_better": true
+}

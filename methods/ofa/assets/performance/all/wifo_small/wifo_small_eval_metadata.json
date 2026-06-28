@@ -1,0 +1,7 @@
+{
+  "task": "wifo",
+  "checkpoint": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA/runs/wifo_small_ofa/ofa_last.pt",
+  "points": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA/results/wifo_small/wifo_small_ofa_points.csv",
+  "selected_source_dir": "${EXPERIMENT_ROOT}/selected_ablation_clean_plots_20260517",
+  "num_rows": 18
+}

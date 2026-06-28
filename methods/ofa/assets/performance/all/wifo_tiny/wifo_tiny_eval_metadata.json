@@ -1,0 +1,7 @@
+{
+  "task": "wifo",
+  "checkpoint": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA/runs/20260527_converged/wifo_tiny_ofa/ofa_best.pt",
+  "points": "${RAN_BENCHMARK_ASSET_ROOT}/baselines/OFA/results/wifo_tiny/wifo_tiny_ofa_points.csv",
+  "selected_source_dir": "${EXPERIMENT_ROOT}/wifo_all_sizes_four_methods_converged_20260527/selected_source",
+  "num_rows": 18
+}
