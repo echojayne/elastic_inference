@@ -39,6 +39,7 @@ export ELASTIC_INFERENCE_METHODS_ROOT=/path/to/elastic_inference_methods
 export RAN_BENCHMARK_ROOT=/path/to/ran_benchmarks
 export RAN_BENCHMARK_ASSET_ROOT=/path/to/ran_benchmark_assets
 export STRUJEPA_ROOT=/path/to/StruJEPA
+export STRUJEPA_RAN_RUN_ROOT=/path/to/strujepa_ran_runs
 ```
 
 For a local asset mirror inside this checkout, use:
@@ -46,6 +47,7 @@ For a local asset mirror inside this checkout, use:
 ```bash
 export ELASTIC_INFERENCE_METHODS_ROOT=/path/to/elastic_inference_methods
 export RAN_BENCHMARK_ASSET_ROOT=/path/to/ran_benchmark_assets
+export STRUJEPA_RAN_RUN_ROOT=/path/to/strujepa_ran_runs
 ```
 
 `RAN_BENCHMARK_ASSET_ROOT` is also exported internally as
